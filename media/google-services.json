@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "427252918852",
+    "firebase_url": "https://ta-beauty-default-rtdb.firebaseio.com",
+    "project_id": "ta-beauty",
+    "storage_bucket": "ta-beauty.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427252918852:android:788fe1ba0f12d11fa02a11",
+        "android_client_info": {
+          "package_name": "vn.tabeauty"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBptt9rmAHYkEiV1HQjYZ_ARwhx4PYd5sQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427252918852:android:ebfa0f78ac0cdd8da02a11",
+        "android_client_info": {
+          "package_name": "vn.tabeauty2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBptt9rmAHYkEiV1HQjYZ_ARwhx4PYd5sQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
